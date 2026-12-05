@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1024, 1024
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "entry.png")
+OUT = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", HERE), "entry.png")
 
 NAVY = (13, 27, 46)
 NAVY_PANEL = (17, 36, 60)
