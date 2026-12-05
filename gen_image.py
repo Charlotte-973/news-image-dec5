@@ -183,7 +183,7 @@ BRIEFS = [
     ("NEW YORK", "Chef dies after subway beating", "INSHORTS"),
     ("CUBA", "Pilot drops anti-regime leaflets", "CAMVISTA"),
     ("HORN", "Strongest El Ni\u00f1o; drought deepens", "HANSEN"),
-    ("NEW ZEALAND", "Recounts under way", "WEBFITNEWS"),
+    ("NEW ZEALAND", "Recount confirms Labour win", "WEBFITNEWS"),
 ]
 
 JUDGE_NOTE = ("DEAR JUDGE: EVERY HEADLINE HERE WAS "
